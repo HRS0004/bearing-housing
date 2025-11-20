@@ -1,0 +1,11 @@
+Model Information:
+* title:	Bearing Housing
+* source:	https://sketchfab.com/3d-models/bearing-housing-bb8865e0408d42049145baca6c889b99
+* author:	hrishikeshsupe2004 (https://sketchfab.com/hrishikeshsupe2004)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Bearing Housing" (https://sketchfab.com/3d-models/bearing-housing-bb8865e0408d42049145baca6c889b99) by hrishikeshsupe2004 (https://sketchfab.com/hrishikeshsupe2004) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
